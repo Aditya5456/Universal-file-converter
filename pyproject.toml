@@ -1,0 +1,10 @@
+[project]
+name = "universal-file-converter"
+version = "1.0.0"
+description = "Local-first file converter. Files are processed on this computer."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"

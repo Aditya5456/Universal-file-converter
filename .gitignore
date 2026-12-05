@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Local configuration and secrets
+.env
+.env.*.local
+!.env.example
+
+# Runtime files and user data
+data/
+temp/
+*.sqlite
+*.sqlite3
+*.db
+logs/
+*.log
+uploads/
+outputs/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local probe and tool downloads
+tools/
+*.pdf
+*.png
+*.jpg
+*.webp
+*.tif
+*.ico
+*.bmp
+!frontend/public/**
+
+# Project documentation media
+!assets/
+!assets/converter-workspace.png
